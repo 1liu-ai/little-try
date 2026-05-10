@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>💕 恋爱计时器 - Hello Kitty版</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.zeoseven.com/122/main/result.css" rel="stylesheet" type="text/css">
+    <style>
+        @import url("https://fontsapi.zeoseven.com/122/main/result.css");
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Hello Kitty装饰 -->
+        <div class="kitty-ears">
+            <div class="ear left"></div>
+            <div class="ear right"></div>
+        </div>
+        
+        <div class="header">
+            <div class="kitty-face">
+                <div class="eyes">
+                    <div class="eye left"></div>
+                    <div class="eye right"></div>
+                </div>
+                <div class="nose"></div>
+                <div class="mouth"></div>
+                <div class="whiskers left">
+                    <div class="whisker"></div>
+                    <div class="whisker"></div>
+                    <div class="whisker"></div>
+                </div>
+                <div class="whiskers right">
+                    <div class="whisker"></div>
+                    <div class="whisker"></div>
+                    <div class="whisker"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 名字输入 -->
+        <div class="input-section">
+            <div class="name-inputs">
+                <div class="name-group">
+                    <label>💕 小可爱</label>
+                    <input type="text" id="name1" placeholder="输入你的名字">
+                </div>
+                <div class="heart-symbol">❤️</div>
+                <div class="name-group">
+                    <label>💕 大宝贝</label>
+                    <input type="text" id="name2" placeholder="输入TA的名字">
+                </div>
+            </div>
+        </div>
+
+        <!-- 日期选择 -->
+        <div class="date-section">
+            <label>💖 恋爱开始日期</label>
+            <input type="date" id="startDate">
+        </div>
+
+        <!-- 保存按钮 -->
+        <button class="round-btn save-btn" onclick="saveData()">
+            💾 保存
+        </button>
+
+        <!-- 恋爱时间显示 -->
+        <div class="result-section" id="resultSection" style="display: none;">
+            <div class="love-title" id="loveTitle">
+                💕 在一起的时光 💕
+            </div>
+            
+            <div class="time-display">
+                <div class="time-item">
+                    <div class="time-value" id="days">0</div>
+                    <div class="time-label">天</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-item">
+                    <div class="time-value" id="hours">0</div>
+                    <div class="time-label">时</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-item">
+                    <div class="time-value" id="minutes">0</div>
+                    <div class="time-label">分</div>
+                </div>
+                <div class="time-separator">:</div>
+                <div class="time-item">
+                    <div class="time-value" id="seconds">0</div>
+                    <div class="time-label">秒</div>
+                </div>
+            </div>
+
+            <div class="love-quote" id="loveQuote">
+                💕 已经在一起X天啦 💕
+            </div>
+        </div>
+
+        <!-- 纪念日倒计时 -->
+        <div class="anniversary-section" id="anniversarySection" style="display: none;">
+            <div class="anniversary-title">
+                🎉 纪念日倒计时 🎉
+            </div>
+            <div class="anniversary-card" id="nextAnniversary">
+                <div class="anniversary-info">
+                    <div class="anniversary-year" id="anniversaryYear">1</div>
+                    <div class="anniversary-label">周年纪念日</div>
+                </div>
+                <div class="anniversary-countdown">
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="countdownDays">0</div>
+                        <div class="countdown-label">天</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="countdownHours">0</div>
+                        <div class="countdown-label">时</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="countdownMinutes">0</div>
+                        <div class="countdown-label">分</div>
+                    </div>
+                    <div class="countdown-item">
+                        <div class="countdown-value" id="countdownSeconds">0</div>
+                        <div class="countdown-label">秒</div>
+                    </div>
+                </div>
+                <div class="anniversary-date" id="anniversaryDate">
+                    💕 XXXX年XX月XX日 💕
+                </div>
+            </div>
+        </div>
+
+        <!-- 修改按钮 -->
+        <button class="round-btn edit-btn" id="editBtn" style="display: none;" onclick="editData()">
+            ✏️ 修改
+        </button>
+
+        <!-- 底部装饰 -->
+        <div class="footer">
+            <div class="bows">
+                <span>🎀</span>
+                <span>💗</span>
+                <span>🎀</span>
+                <span>💗</span>
+                <span>🎀</span>
+            </div>
+            <p>Made with 💖 for you</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
